@@ -1,10 +1,5 @@
 # Vincent · HQ Studio 👋
 
-<!--
-**vincent-HQ-Studio/vincent-HQ-Studio** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-
-
 > *Building things that work — and look like they mean it.*
 
 ---
